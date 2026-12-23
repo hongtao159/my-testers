@@ -28,7 +28,9 @@ export APP_ID
 # named `x; id` would run `id` on the emulator, as root when `adb root` ran above.
 # scripts/device_state.py already refuses such a value; the same rule applies here.
 case "$APP_ID" in ""|*[!A-Za-z0-9._-]*) echo "::error::invalid app id from the APK or app_id: refusing to pass it to adb"; exit 1 ;; esac
-adb install -r -g app.apk || adb install -r app.apk
+if ! adb install -r -g app.apk; then
+  adb install -r app.apk || { echo "::error::could not install app.apk (ABI mismatch or bad APK); stopping this job instead of launching nothing"; exit 1; }
+fi
 adb shell settings put system font_scale "${FONT_SCALE:-1.0}"
 [ "${THEME:-light}" = dark ] && adb shell cmd uimode night yes
 # High contrast text and color blindness filter. Animations are already off on every emulator (disable-animations in the workflow).
