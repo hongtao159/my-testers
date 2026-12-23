@@ -94,3 +94,20 @@ Write both files with the Write tool (writing through the shell is blocked).
   Do not report it.
 - The "Tips - This is a merged new menu setting" dialog is an intentional hint for customers.
   Do not report the dialog itself, its wording, or that it covers menu items.
+
+- Accessibility findings are OUT OF SCOPE for this run: do not report small touch targets (<48 dp),
+  unnamed controls, missing content descriptions, or debug route labels in the accessibility tree.
+- The coaching hints ("Long press to delete…", "Long press to delete messages in bulk") are
+  intentional: do not report that they stay on screen, cover device names or message titles.
+- The scroll-to-top floating button overlapping dashboard values is expected: do not report it.
+- On small screens the on-screen keyboard may cover the Sign in button (the keyboard takes the
+  lower half of the screen). That is expected: do not report it.
+- The account name "%hongtao%" in the left menu is an intentionally set display name: do not report it.
+- The Weather Map is white by design (including in the dark theme): do not report the white map.
+- The Graph title (e.g. "Rainfall: Daily") is just the title and does not need to follow the
+  selected time range: do not report it.
+- The home dashboard may stop with the last card partly visible at the bottom of the screen;
+  this is normal: do not report that the page cannot be scrolled further.
+- The right-side "…" device menu can be dismissed by tapping outside; do not report a screenshot
+  that shows only a dim scrim while it is closing. Tap the middle of a menu item (e.g. "Alert")
+  to be sure you hit it.
