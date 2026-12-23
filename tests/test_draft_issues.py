@@ -84,7 +84,7 @@ class DraftIssuesEndToEnd(unittest.TestCase):
         self.assertIn("=== Draft 1/3 ===", proc.stdout)
         self.assertIn("Title: App crashes on rotate | landscape", proc.stdout)
         self.assertIn("Title: Send button cut at large text", proc.stdout)
-        self.assertIn("`anna`, Pixel 8, Android 15 (en-GB, x1.3)", proc.stdout)
+        self.assertIn("`anna`, Pixel 9, Android 15 (en-GB, x1.3)", proc.stdout)
         self.assertIn("`noah`, iPhone 16 Pro Max, iOS 18 (en-US, extra-extra-extra-large)", proc.stdout)
         self.assertNotIn("—", proc.stdout)
         self.assertIn("`anna/results/anna/05.png`", proc.stdout)

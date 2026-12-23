@@ -6,7 +6,7 @@
     "goal": "Sign in with the test account, explore the home page and the left and right menus, and report anything that does not fit the screen or work.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.3, "theme": "light"}
+    "device": {"name": "Pixel 9, Android 15", "profile": "pixel_9", "android_api": 35, "font_scale": 1.3, "theme": "light"}
   },
   {
     "id": "malik",
