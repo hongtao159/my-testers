@@ -59,6 +59,13 @@ if [ -n "${NETWORK:-}" ]; then
       echo "Could not set $NETWORK network: persona runs without it"
     fi
   fi
+else
+  # No special network persona: force full speed and no added latency. The 3G icon in the
+  # status bar is the emulated radio type, not a speed limit.
+  adb emu network speed full >/dev/null 2>&1 || true
+  adb emu network delay none >/dev/null 2>&1 || true
+  echo "Network full speed, as the emulator reports it:"
+  adb emu network status 2>/dev/null | grep -E 'speed|latency' || true
 fi
 adb emu geo fix "${GEO#*,}" "${GEO%,*}" >/dev/null 2>&1   # longitude first
 # The state the app needs before it opens, from fixtures/ (docs/fixtures.md). A file that is not valid stops here

@@ -62,12 +62,20 @@ Write both files with the Write tool (writing through the shell is blocked).
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`
 
+
 ## This app: Ecowitt (com.ost.ecowitt)
 
 - App package: com.ost.ecowitt. The test account, password and login steps are in `test_account.md`:
   read it first, then use it when the app asks you to sign in.
+- The login page has a language selector at the bottom-left corner. If the page is not in a language
+  you read, tap it and pick a language you understand. Language and translation problems are NOT the
+  target of this run: do not report them, unless they block you from signing in.
 - The app requires login before anything else: sign in with the test account, then start the mission.
-- After login, focus on: the home page, the left menu and the right menu (if any).
-- Check: cut or truncated text, buttons that do nothing, crashes, freezes, strange prompts.
-- Do not change real device settings; do not delete the account, sign out, pay or do other destructive actions.
+- Do NOT stop at the login page. After you are signed in, test the app's real features: the home
+  page and its dashboards, both side menus (left and right), devices, graphs, weather map, alerts,
+  settings and messages. Open as many of them as your budget allows.
+- Report the concrete problems you find there: cut or truncated text, buttons that do nothing, wrong
+  values, crashes, freezes, strange prompts, empty states with no guidance.
+- Do not change real device parameters, do not delete the account, sign out, pay or do other
+  destructive actions.
 - If a permission request or privacy agreement dialog appears, allow it and continue.
