@@ -79,3 +79,18 @@ Write both files with the Write tool (writing through the shell is blocked).
 - Do not change real device parameters, do not delete the account, sign out, pay or do other
   destructive actions.
 - If a permission request or privacy agreement dialog appears, allow it and continue.
+
+## Known by design — do NOT report these as bugs
+
+- Graph time-range row: it may look cut at the right edge, but there is a small right-pointing arrow
+  below "Weekly": tap it and the later options (Monthly, Yearly, 7/30 Days, Custom) appear.
+  Working as designed — do not report the range row as a defect.
+- The Graph metric picker sheet is a vertically scrollable list by design: pick options by swiping
+  up/down. Do not report that it covers the chart, its first paint, or that options look clipped.
+- Weather Map loads slowly because the map tiles are large: a blank white map area, slow drawing
+  and a delay before tiles/markers appear are expected. Wait for it (up to ~30 s) before concluding
+  anything; do not report slow map loading, a blank map while loading, or missing map data as bugs.
+- The toast "invalid version" shown right after sign-in is expected on this test build.
+  Do not report it.
+- The "Tips - This is a merged new menu setting" dialog is an intentional hint for customers.
+  Do not report the dialog itself, its wording, or that it covers menu items.
