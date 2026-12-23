@@ -6,7 +6,7 @@
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.3, "theme": "light"}
   },
   {
     "id": "malik",
