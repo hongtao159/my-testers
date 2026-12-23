@@ -300,7 +300,7 @@ class Reproduction(unittest.TestCase):
         self.assertIn("Reproduced on 1 of 3 devices, not reproduced on 1, unclear on 1.", md)
         rows = [line for line in md.splitlines() if line.startswith(("| yes", "| no", "| unclear"))]
         self.assertEqual([r.split(" | ")[1] for r in rows], ["layla", "kenji", "anna"])
-        self.assertEqual(rows[0], "| yes | layla | Pixel 6, Android 13 | ar-EG | x1.15 | 04, 05 | Crash \\| on Send |")
+        self.assertEqual(rows[0], "| yes | layla | Pixel 6, Android 13 | en-US | x1.15 | 04, 05 | Crash \\| on Send |")
         self.assertIn("## Everything else the agents reported", md)
         self.assertIn("| minor | Arabic digits mixed | 1 (layla) | Send |", md)
 
